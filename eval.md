@@ -1,4 +1,3 @@
-#Eval
 The funkiest command. Evaluates some code in JavaScript.
 
 **Syntax:**
