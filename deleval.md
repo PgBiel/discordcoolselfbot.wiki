@@ -1,4 +1,4 @@
-Same as `/eval` but, if there is an error, deletes the message (and prints error to console obviously).
+Same as [`/eval`](/PgBiel/discordcoolselfbot/wiki/eval) but, if there is an error, deletes the message (and prints error to console obviously).
 
 **Syntax:**
 
