@@ -1,4 +1,4 @@
-##The Tag System
+## The Tag System
 The tag system is a way to make commands used only to print text and used on the go. Useful for mobile, for example.
 
 **Syntax:**
